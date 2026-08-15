@@ -1,0 +1,7 @@
+{
+  "name": "web-budget-dashboard",
+  "title": "Web Budget Dashboard",
+  "kind": "web",
+  "index": 8,
+  "description": "A functional browser based web budget dashboard project with interactive inputs and visible calculated results."
+}
